@@ -1,6 +1,6 @@
 [Style Guide](https://github.com/invenia/BlueStyle)
 
-$example -- the $ means to evaluate the example.
+$example -- the $ means to evaluate the example. It is the [interpolation](https://docs.julialang.org/en/v1/manual/metaprogramming/#man-expression-interpolation) symbol.
 
 _variable -- the _ in front of name denotes a variable name.
 
