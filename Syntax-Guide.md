@@ -4,7 +4,10 @@ $example -- the $ means to evaluate the example.
 
 _variable -- the _ in front of name denotes a variable name.
 
-:symbol -- the : in front of a name denotes a symbol.
+:symbol -- the : in front of a name denotes a [symbol](https://docs.julialang.org/en/v1/manual/metaprogramming/#Symbols).
 
 _ -- the _ on its own means _nothing_ value
 
+@macro -- the @ makes something [macro](https://docs.julialang.org/en/v1/manual/metaprogramming/#man-macros)
+
+... -- [splatting](https://docs.julialang.org/en/v1/manual/metaprogramming/#Splatting-interpolation)
