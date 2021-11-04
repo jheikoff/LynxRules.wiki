@@ -1,0 +1,9 @@
+[Style Guide](https://github.com/invenia/BlueStyle)
+
+$example  -- the $ means to evaluate the example.
+
+_variable -- the _ in front of name denotes a variable name.
+
+:symbol   -- the : in front of a name denotes a symbol.
+_         -- the _ on its own means _nothing_ value
+
